@@ -1,0 +1,16 @@
+type Announcement {
+    id: ID!
+    message: String!
+}
+
+type Query {
+    getWelcomeMessage: String
+}
+
+type Mutation {
+    publishAnnouncement(message: String!): Announcement
+}
+
+type Subscription {
+    announcements: Announcement
+}
